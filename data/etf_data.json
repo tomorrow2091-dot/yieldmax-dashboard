@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T11:16:31.307658+09:00",
+  "last_updated": "2026-12-19T00:39:34.563530+09:00",
   "declaration_date": "2025-10-15",
   "ex_record_date": "2025-10-16",
   "payment_date": "2025-10-17",
@@ -7,15 +7,33 @@
     {
       "symbol": "TSLY",
       "name": "YieldMax TSL Option Income Strategy ETF",
-      "dividend": 0.4,
-      "rate": 30,
-      "sec": 1,
-      "roc": 30,
+      "dividend": 1.02,
+      "rate": 52,
+      "sec": 3,
+      "roc": 92,
       "period": "Weekly"
     },
     {
       "symbol": "NVDY",
       "name": "YieldMax NVD Option Income Strategy ETF",
+      "dividend": 1.04,
+      "rate": 94,
+      "sec": 5,
+      "roc": 94,
+      "period": "Weekly"
+    },
+    {
+      "symbol": "MSTY",
+      "name": "YieldMax MST Option Income Strategy ETF",
+      "dividend": 0.78,
+      "rate": 88,
+      "sec": 4,
+      "roc": 68,
+      "period": "Weekly"
+    },
+    {
+      "symbol": "APLY",
+      "name": "YieldMax APL Option Income Strategy ETF",
       "dividend": 0.72,
       "rate": 62,
       "sec": 3,
@@ -23,109 +41,91 @@
       "period": "Weekly"
     },
     {
-      "symbol": "MSTY",
-      "name": "YieldMax MST Option Income Strategy ETF",
-      "dividend": 0.95,
-      "rate": 85,
-      "sec": 1,
-      "roc": 85,
-      "period": "Weekly"
-    },
-    {
-      "symbol": "APLY",
-      "name": "YieldMax APL Option Income Strategy ETF",
-      "dividend": 0.82,
-      "rate": 32,
-      "sec": 3,
-      "roc": 72,
-      "period": "Weekly"
-    },
-    {
       "symbol": "GOOY",
       "name": "YieldMax GOO Option Income Strategy ETF",
-      "dividend": 0.37,
-      "rate": 87,
-      "sec": 3,
-      "roc": 27,
+      "dividend": 0.25,
+      "rate": 95,
+      "sec": 1,
+      "roc": 15,
       "period": "Weekly"
     },
     {
       "symbol": "AMZY",
       "name": "YieldMax AMZ Option Income Strategy ETF",
-      "dividend": 0.56,
-      "rate": 66,
-      "sec": 2,
-      "roc": 46,
+      "dividend": 0.75,
+      "rate": 25,
+      "sec": 1,
+      "roc": 65,
       "period": "Weekly"
     },
     {
       "symbol": "NFLY",
       "name": "YieldMax NFL Option Income Strategy ETF",
-      "dividend": 0.6,
-      "rate": 50,
-      "sec": 1,
-      "roc": 50,
+      "dividend": 0.69,
+      "rate": 39,
+      "sec": 5,
+      "roc": 59,
       "period": "Weekly"
     },
     {
       "symbol": "CONY",
       "name": "YieldMax CON Option Income Strategy ETF",
-      "dividend": 0.26,
-      "rate": 96,
-      "sec": 2,
-      "roc": 16,
+      "dividend": 0.77,
+      "rate": 87,
+      "sec": 3,
+      "roc": 67,
       "period": "Weekly"
     },
     {
       "symbol": "OARK",
       "name": "YieldMax OARK Option Income Strategy ETF",
-      "dividend": 0.59,
-      "rate": 69,
-      "sec": 5,
-      "roc": 49,
+      "dividend": 0.47,
+      "rate": 77,
+      "sec": 3,
+      "roc": 37,
       "period": "Weekly"
     },
     {
       "symbol": "PYPY",
       "name": "YieldMax PP Option Income Strategy ETF",
-      "dividend": 0.33,
-      "rate": 43,
-      "sec": 4,
-      "roc": 23,
+      "dividend": 0.87,
+      "rate": 77,
+      "sec": 3,
+      "roc": 77,
       "period": "Weekly"
     },
     {
       "symbol": "PLTY",
       "name": "YieldMax PLT Option Income Strategy ETF",
-      "dividend": 0.57,
-      "rate": 27,
-      "sec": 3,
-      "roc": 47,
+      "dividend": 0.7,
+      "rate": 60,
+      "sec": 1,
+      "roc": 60,
       "period": "Weekly"
     },
     {
       "symbol": "HOOY",
       "name": "YieldMax HOO Option Income Strategy ETF",
-      "dividend": 0.89,
-      "rate": 79,
-      "sec": 5,
-      "roc": 79,
+      "dividend": 1.03,
+      "rate": 73,
+      "sec": 4,
+      "roc": 93,
       "period": "Weekly"
     },
     {
       "symbol": "MARO",
       "name": "YieldMax MARO Option Income Strategy ETF",
-      "dividend": 0.22,
-      "rate": 92,
+      "dividend": 0.17,
+      "rate": 27,
       "sec": 3,
-      "roc": 12,
+      "roc": 7,
       "period": "Weekly"
     },
     {
       "symbol": "SMCY",
       "name": "YieldMax SMC Option Income Strategy ETF",
       "dividend": 0.62,
-      "rate": 52,
+      "rate": 32,
       "sec": 3,
       "roc": 52,
       "period": "Weekly"
@@ -133,8 +133,8 @@
   ],
   "statistics": {
     "total_count": 14,
-    "avg_rate": 62.14,
-    "max_rate": 96,
-    "min_rate": 27
+    "avg_rate": 63.43,
+    "max_rate": 95,
+    "min_rate": 25
   }
 }
